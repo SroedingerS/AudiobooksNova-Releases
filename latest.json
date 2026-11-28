@@ -1,14 +1,14 @@
 {
-  "tag_name": "v3.0.2z",
-  "name": "Аудиокниги Nova 3.0.2z",
-  "body": "1. В поиске по онлайн-книгам совпадения по названию показываются первыми. Похожие книги появляются после них.\n2. В карточках отображаются жанры и полные описания, если источник их передаёт. При наличии русского описания Nova выбирает его.\n3. Если в описании указаны автор или чтец, Nova показывает их в соответствующих полях.",
-  "html_url": "https://github.com/SroedingerS/AudiobooksNova-Releases/releases/tag/v3.0.2z",
+  "tag_name": "v3.0.3",
+  "name": "Аудиокниги Nova 3.0.3",
+  "body": "1. Онлайн-записи быстрее начинают играть. Поиск сначала проверяет само название и учитывает подписи вроде «Читает:».\n2. Повторный импорт возвращает скрытую книгу в «Сторонние книги» с сохранённой позицией. Нажатие на автора или чтеца в локальной книге открывает подборку из твоих файлов.\n3. Громкость перед остановкой по таймеру снижается плавнее.",
+  "html_url": "https://github.com/SroedingerS/AudiobooksNova-Releases/releases/tag/v3.0.3",
   "assets": [
     {
-      "name": "AudiobooksNova-3.0.2z.apk",
-      "size": 15700342,
-      "digest": "sha256:2b47372b89bb630ada0a895938b64c856126edaaa930033e76b1c760fa16c9a4",
-      "browser_download_url": "https://github.com/SroedingerS/AudiobooksNova-Releases/releases/download/v3.0.2z/AudiobooksNova-3.0.2z.apk"
+      "name": "AudiobooksNova-3.0.3.apk",
+      "size": 15716726,
+      "digest": "sha256:a429c6acec756b6158f7727ab9de75e45013b383252dcd3699082ef5ddc05b41",
+      "browser_download_url": "https://github.com/SroedingerS/AudiobooksNova-Releases/releases/download/v3.0.3/AudiobooksNova-3.0.3.apk"
     }
   ]
 }
