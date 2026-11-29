@@ -1,14 +1,14 @@
 {
-  "tag_name": "v3.0.3",
-  "name": "Аудиокниги Nova 3.0.3",
-  "body": "1. Онлайн-записи быстрее начинают играть. Поиск сначала проверяет само название и учитывает подписи вроде «Читает:».\n2. Повторный импорт возвращает скрытую книгу в «Сторонние книги» с сохранённой позицией. Нажатие на автора или чтеца в локальной книге открывает подборку из твоих файлов.\n3. Громкость перед остановкой по таймеру снижается плавнее.",
-  "html_url": "https://github.com/SroedingerS/AudiobooksNova-Releases/releases/tag/v3.0.3",
+  "tag_name": "v3.0.3a",
+  "name": "Аудиокниги Nova 3.0.3a",
+  "body": "1. Если источник ещё не передал длительность всех глав, Nova не выдаёт их неполную сумму за время всей книги. Фильтр учитывает известную длительность издания.\n2. После импорта аудиокниг можно сразу открыть список «Сторонние книги» с импортированной копией.\n3. Перемотка переходит через границы глав. В настройках плеера можно задать второй шаг для крайних кнопок. По умолчанию они переключают главы.",
+  "html_url": "https://github.com/SroedingerS/AudiobooksNova-Releases/releases/tag/v3.0.3a",
   "assets": [
     {
-      "name": "AudiobooksNova-3.0.3.apk",
+      "name": "AudiobooksNova-3.0.3a.apk",
       "size": 15716726,
-      "digest": "sha256:a429c6acec756b6158f7727ab9de75e45013b383252dcd3699082ef5ddc05b41",
-      "browser_download_url": "https://github.com/SroedingerS/AudiobooksNova-Releases/releases/download/v3.0.3/AudiobooksNova-3.0.3.apk"
+      "digest": "sha256:d20ba996ce4dbba071d13070c7d572b10755ffc8ab5cd361fab602400894cd01",
+      "browser_download_url": "https://github.com/SroedingerS/AudiobooksNova-Releases/releases/download/v3.0.3a/AudiobooksNova-3.0.3a.apk"
     }
   ]
 }
