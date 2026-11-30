@@ -1,14 +1,14 @@
 {
-  "tag_name": "v3.0.3b",
-  "name": "Аудиокниги Nova 3.0.3b",
-  "body": "1. Улучшен запуск с кнопки Play на виджете. Журнал помогает проследить, на каком этапе остановилось возобновление.\n2. «Сторонние книги» открываются списком. В папки можно перейти отдельно, а после импорта Nova покажет добавленную книгу даже при включённом фильтре.\n3. Меню и окна уведомлений используют цвета палитры «Закат».\n4. Длинный шаг перемотки показывается в минутах. Назначение крайних кнопок можно выбрать в настройках плеера.",
-  "html_url": "https://github.com/SroedingerS/AudiobooksNova-Releases/releases/tag/v3.0.3b",
+  "tag_name": "v3.0.3c",
+  "name": "Аудиокниги Nova 3.0.3c",
+  "body": "1. Если плеер закрыт, центральная кнопка виджета открывает Nova. Если книга доступна для продолжения, кнопка ставит её на паузу или возобновляет.\n2. Значки «15» на виджете показываются при шаге 15 секунд. При другом шаге используются обычные стрелки.\n3. Стрелка рядом с «Библиотекой» доступна и в обзоре. Строка остаётся на экране при прокрутке результатов поиска.\n4. Nova распознаёт главы Fanmir. Если Fantbox требует подтверждение, окно проверки появляется при импорте ссылки.",
+  "html_url": "https://github.com/SroedingerS/AudiobooksNova-Releases/releases/tag/v3.0.3c",
   "assets": [
     {
-      "name": "AudiobooksNova-3.0.3b.apk",
-      "size": 15716726,
-      "digest": "sha256:1aea3f22cc91798b594043febba65edc5c2b2a2d48cd0a8feb32c0bfe1d0f2b6",
-      "browser_download_url": "https://github.com/SroedingerS/AudiobooksNova-Releases/releases/download/v3.0.3b/AudiobooksNova-3.0.3b.apk"
+      "name": "AudiobooksNova-3.0.3c.apk",
+      "size": 15733110,
+      "digest": "sha256:81225e1aa8b754a5494a1513194cf5d6ab99cee21a791ff8f6107a558adce527",
+      "browser_download_url": "https://github.com/SroedingerS/AudiobooksNova-Releases/releases/download/v3.0.3c/AudiobooksNova-3.0.3c.apk"
     }
   ]
 }
