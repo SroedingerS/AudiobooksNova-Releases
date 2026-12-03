@@ -12,7 +12,7 @@
 
 Откройте раздел **Releases** и выберите последний файл `AudiobooksNova-*.apk`. Для обновления поверх установленной Nova цифровая подпись APK должна совпадать.
 
-Актуальная версия: **3.0.3d**. Улучшена стабильность приложения. [Описание изменений](RELEASE-3.0.3d.md) · [Скачать APK](https://github.com/SroedingerS/AudiobooksNova-Releases/releases/download/v3.0.3d/AudiobooksNova-3.0.3d.apk).
+Актуальная версия: **3.0.3e**. Добавлен запуск плеера без автоматического воспроизведения. [Описание изменений](RELEASE-3.0.3e.md) · [Скачать APK](https://github.com/SroedingerS/AudiobooksNova-Releases/releases/download/v3.0.3e/AudiobooksNova-3.0.3e.apk).
 
 Минимальная версия: Android 6.0 (API 23). Поддерживаются телефоны, планшеты и Android TV, книжная и альбомная ориентации.
 

@@ -1,14 +1,14 @@
 {
-  "tag_name": "v3.0.3d",
-  "name": "Аудиокниги Nova 3.0.3d",
-  "body": "Улучшена стабильность приложения.\n\n- Если AudioBoo запрашивает проверку при поиске, Nova покажет её и продолжит тот же запрос после подтверждения. Это работает и при поиске по всем источникам.\n- На карточке AudioBoo видно, когда доступен только фрагмент, источник не передал главы или проверку нужно повторить.\n- В меню карточки на своей полке появилась команда «Убрать с этой полки». История, позиции и другие полки сохраняются.\n- Экран импорта теперь заранее объясняет, когда Nova создаёт копии и как слушать файлы из папки без копирования.",
-  "html_url": "https://github.com/SroedingerS/AudiobooksNova-Releases/releases/tag/v3.0.3d",
+  "tag_name": "v3.0.3e",
+  "name": "Аудиокниги Nova 3.0.3e",
+  "body": "Добавлен запуск плеера без автоматического воспроизведения.\n\n- В настройках стартовой страницы появился режим «Плеер · без автозапуска». Плеер откроется на сохранённой позиции, а начать слушать можно вручную.\n- Если в главе нет читаемого текста, читалка покажет сообщение и предложит открыть файл заново. В такой главе озвучивание недоступно.",
+  "html_url": "https://github.com/SroedingerS/AudiobooksNova-Releases/releases/tag/v3.0.3e",
   "assets": [
     {
-      "name": "AudiobooksNova-3.0.3d.apk",
+      "name": "AudiobooksNova-3.0.3e.apk",
       "size": 15733110,
-      "digest": "sha256:074f17da1a4c60f3dfb8d6d6060824c830265d7ba8b36980c7068fe4c5fd8cb2",
-      "browser_download_url": "https://github.com/SroedingerS/AudiobooksNova-Releases/releases/download/v3.0.3d/AudiobooksNova-3.0.3d.apk"
+      "digest": "sha256:856d3c9ce0a5d237364e86e52df12f5d078db6a30304719b4975c8c280fc93c4",
+      "browser_download_url": "https://github.com/SroedingerS/AudiobooksNova-Releases/releases/download/v3.0.3e/AudiobooksNova-3.0.3e.apk"
     }
   ]
 }
