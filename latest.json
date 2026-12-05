@@ -1,14 +1,14 @@
 {
-  "tag_name": "v3.0.3f",
-  "name": "Аудиокниги Nova 3.0.3f",
-  "body": "Настройка «Кнопки плеера» теперь применяется в широком плеере телефона и в раскладках планшета. Скорость, таймер, громкость и эквалайзер показываются в выбранном порядке.\n\nВ читалку через OPDS можно добавить каталог flibusta.su. В Nova доступны новинки, поиск и карточки книг. Действия на карточке зависят от того, что предлагает конкретное издание.\n\nЖурнал ошибок показывает, получила ли Nova команду Play из уведомления и почему она могла не дойти до плеера.",
-  "html_url": "https://github.com/SroedingerS/AudiobooksNova-Releases/releases/tag/v3.0.3f",
+  "tag_name": "v3.0.3g",
+  "name": "Аудиокниги Nova 3.0.3g",
+  "body": "Воспроизведение из шторки может восстановить сохранённую очередь после выгрузки плеера Android.\nДокачка сохраняет уже полученные данные при перенаправлениях «Поля книг» и проверяет, что источник отдаёт продолжение того же файла.",
+  "html_url": "https://github.com/SroedingerS/AudiobooksNova-Releases/releases/tag/v3.0.3g",
   "assets": [
     {
-      "name": "AudiobooksNova-3.0.3f.apk",
-      "size": 15733110,
-      "digest": "sha256:ab49c50cb26e69f12d3d2a3026aeb4f99953108d4dad51d0e392b31fe8dea5ee",
-      "browser_download_url": "https://github.com/SroedingerS/AudiobooksNova-Releases/releases/download/v3.0.3f/AudiobooksNova-3.0.3f.apk"
+      "name": "AudiobooksNova-3.0.3g.apk",
+      "size": 15749494,
+      "digest": "sha256:b57387adf2ff832371e08f4b462d221316de2c561b42baea55f4eb5b74df90c3",
+      "browser_download_url": "https://github.com/SroedingerS/AudiobooksNova-Releases/releases/download/v3.0.3g/AudiobooksNova-3.0.3g.apk"
     }
   ]
 }
