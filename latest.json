@@ -1,14 +1,14 @@
 {
-  "tag_name": "v3.0.3g",
-  "name": "Аудиокниги Nova 3.0.3g",
-  "body": "Воспроизведение из шторки может восстановить сохранённую очередь после выгрузки плеера Android.\nДокачка сохраняет уже полученные данные при перенаправлениях «Поля книг» и проверяет, что источник отдаёт продолжение того же файла.",
-  "html_url": "https://github.com/SroedingerS/AudiobooksNova-Releases/releases/tag/v3.0.3g",
+  "tag_name": "v3.0.3h",
+  "name": "Аудиокниги Nova 3.0.3h",
+  "body": "Исправлен состав циклов Аудиокниги.PRO. При поиске цикла по всем источникам издания разделены по сайтам.\n\nДля перемотки назад Nova уточняет длительность предыдущей локальной главы. Кнопки виджета и шторки также учитывают границы глав.\n\nПри возобновлении загрузки Nova сначала пробует адрес, для которого сохранена проверка частичного файла.",
+  "html_url": "https://github.com/SroedingerS/AudiobooksNova-Releases/releases/tag/v3.0.3h",
   "assets": [
     {
-      "name": "AudiobooksNova-3.0.3g.apk",
+      "name": "AudiobooksNova-3.0.3h.apk",
       "size": 15749494,
-      "digest": "sha256:b57387adf2ff832371e08f4b462d221316de2c561b42baea55f4eb5b74df90c3",
-      "browser_download_url": "https://github.com/SroedingerS/AudiobooksNova-Releases/releases/download/v3.0.3g/AudiobooksNova-3.0.3g.apk"
+      "digest": "sha256:3f1b39e8b288c04c2c45ca8a422be512f7ff9b950ba74ddc9eac77acdedfef82",
+      "browser_download_url": "https://github.com/SroedingerS/AudiobooksNova-Releases/releases/download/v3.0.3h/AudiobooksNova-3.0.3h.apk"
     }
   ]
 }
