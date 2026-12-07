@@ -12,7 +12,7 @@
 
 Откройте раздел **Releases** и выберите последний файл `AudiobooksNova-*.apk`. Для обновления поверх установленной Nova цифровая подпись APK должна совпадать.
 
-Актуальная версия: **3.0.3j**. YouTube теперь участвует в общем поиске вместе с книжными источниками. Улучшили распознавание аудиокниг и упоминаний автора и чтеца. [Описание изменений](RELEASE-3.0.3j.md) · [Скачать APK](https://github.com/SroedingerS/AudiobooksNova-Releases/releases/download/v3.0.3j/AudiobooksNova-3.0.3j.apk).
+Актуальная версия: **3.0.3k**. Поиск по имени автора или чтеца в YouTube учитывает публикации найденного канала. Улучшение работает с выбранным YouTube и в поиске по всем источникам. [Описание изменений](RELEASE-3.0.3k.md) · [Скачать APK](https://github.com/SroedingerS/AudiobooksNova-Releases/releases/download/v3.0.3k/AudiobooksNova-3.0.3k.apk).
 
 Минимальная версия: Android 6.0 (API 23). Поддерживаются телефоны, планшеты и Android TV, книжная и альбомная ориентации.
 

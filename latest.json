@@ -1,14 +1,14 @@
 {
-  "tag_name": "v3.0.3j",
-  "name": "Аудиокниги Nova 3.0.3j",
-  "body": "YouTube теперь участвует в общем поиске вместе с книжными источниками. Улучшили распознавание аудиокниг и упоминаний автора и чтеца.\n\nИсправили продление таймера встряхиванием в последние секунды. В настройках таймера можно включить возобновление встряхиванием в течение пяти минут после паузы.\n\nСкрытая сторонняя книга возвращается с прежней позицией, когда её файлы снова появляются в папке после удаления. Её также можно вернуть, повторно выбрав ту же папку в настройках.",
-  "html_url": "https://github.com/SroedingerS/AudiobooksNova-Releases/releases/tag/v3.0.3j",
+  "tag_name": "v3.0.3k",
+  "name": "Аудиокниги Nova 3.0.3k",
+  "body": "Поиск по имени автора или чтеца в YouTube учитывает публикации найденного канала. Улучшение работает с выбранным YouTube и в поиске по всем источникам.\n\nЕсли в начале поиска YouTube нет видимых книг, Nova проверяет следующие страницы.\n\nЕсли имя автора или чтеца обрезано в выдаче, Nova сверяет полное описание записи.\n\nВ журнал добавили счётчики полученных видео, распознанных аудиокниг и видимых карточек.",
+  "html_url": "https://github.com/SroedingerS/AudiobooksNova-Releases/releases/tag/v3.0.3k",
   "assets": [
     {
-      "name": "AudiobooksNova-3.0.3j.apk",
+      "name": "AudiobooksNova-3.0.3k.apk",
       "size": 15749494,
-      "digest": "sha256:b9ff062aed1a38a1ae6dfaab339e9f61637ba7ab857fe244407a40456bb40ef1",
-      "browser_download_url": "https://github.com/SroedingerS/AudiobooksNova-Releases/releases/download/v3.0.3j/AudiobooksNova-3.0.3j.apk"
+      "digest": "sha256:bb92a7e9c8659cd00ab55aa5e9ffcc9610ed253f3bf77718b7b893fa1786c12d",
+      "browser_download_url": "https://github.com/SroedingerS/AudiobooksNova-Releases/releases/download/v3.0.3k/AudiobooksNova-3.0.3k.apk"
     }
   ]
 }
