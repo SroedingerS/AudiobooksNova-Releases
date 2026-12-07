@@ -1,14 +1,14 @@
 {
-  "tag_name": "v3.0.3i",
-  "name": "Аудиокниги Nova 3.0.3i",
-  "body": "Если адрес аудиофайла перестал действовать, Nova обновляет адрес текущей главы и ограничивает повторные попытки, сохраняя позицию.\n\nКнопка импорта отмеченных книг остаётся на экране при прокрутке списка.\n\nКарточка сообщает, что произведение прослушано в другом издании. Позиция этой записи сохраняется отдельно.",
-  "html_url": "https://github.com/SroedingerS/AudiobooksNova-Releases/releases/tag/v3.0.3i",
+  "tag_name": "v3.0.3j",
+  "name": "Аудиокниги Nova 3.0.3j",
+  "body": "YouTube теперь участвует в общем поиске вместе с книжными источниками. Улучшили распознавание аудиокниг и упоминаний автора и чтеца.\n\nИсправили продление таймера встряхиванием в последние секунды. В настройках таймера можно включить возобновление встряхиванием в течение пяти минут после паузы.\n\nСкрытая сторонняя книга возвращается с прежней позицией, когда её файлы снова появляются в папке после удаления. Её также можно вернуть, повторно выбрав ту же папку в настройках.",
+  "html_url": "https://github.com/SroedingerS/AudiobooksNova-Releases/releases/tag/v3.0.3j",
   "assets": [
     {
-      "name": "AudiobooksNova-3.0.3i.apk",
+      "name": "AudiobooksNova-3.0.3j.apk",
       "size": 15749494,
-      "digest": "sha256:c9d372b6a8e8ea0924f66d390831e57121c52e645d3c14881bf7d739087de217",
-      "browser_download_url": "https://github.com/SroedingerS/AudiobooksNova-Releases/releases/download/v3.0.3i/AudiobooksNova-3.0.3i.apk"
+      "digest": "sha256:b9ff062aed1a38a1ae6dfaab339e9f61637ba7ab857fe244407a40456bb40ef1",
+      "browser_download_url": "https://github.com/SroedingerS/AudiobooksNova-Releases/releases/download/v3.0.3j/AudiobooksNova-3.0.3j.apk"
     }
   ]
 }
