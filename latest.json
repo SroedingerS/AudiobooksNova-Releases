@@ -1,14 +1,14 @@
 {
-  "tag_name": "v3.0.3k",
-  "name": "Аудиокниги Nova 3.0.3k",
-  "body": "Поиск по имени автора или чтеца в YouTube учитывает публикации найденного канала. Улучшение работает с выбранным YouTube и в поиске по всем источникам.\n\nЕсли в начале поиска YouTube нет видимых книг, Nova проверяет следующие страницы.\n\nЕсли имя автора или чтеца обрезано в выдаче, Nova сверяет полное описание записи.\n\nВ журнал добавили счётчики полученных видео, распознанных аудиокниг и видимых карточек.",
-  "html_url": "https://github.com/SroedingerS/AudiobooksNova-Releases/releases/tag/v3.0.3k",
+  "tag_name": "v3.0.3l",
+  "name": "Аудиокниги Nova 3.0.3l",
+  "body": "При открытии поиска сразу можно ввести название. Если часть источников не ответила, их можно проверить повторно, сохранив найденные книги.\n\nПоиск YouTube лучше распознаёт имена авторов рассказов и повестей. Совпадения по каналу отмечены отдельно.\n\nНажмите на имя автора или чтеца в плеере, чтобы найти другие книги. В настройках плеера можно выбрать ориентацию экрана.\n\nВ настройках таймера видно, на сколько он включится при следующем запуске. Активный таймер и автоматическое включение можно отключить вместе.\n\nНа пустой полке «Слушаю» появились быстрые переходы. В загрузках можно посмотреть ошибки до очистки.\n\nСократили заставку при запуске и уменьшили объём работы при обновлении библиотеки и загрузок.",
+  "html_url": "https://github.com/SroedingerS/AudiobooksNova-Releases/releases/tag/v3.0.3l",
   "assets": [
     {
-      "name": "AudiobooksNova-3.0.3k.apk",
-      "size": 15749494,
-      "digest": "sha256:bb92a7e9c8659cd00ab55aa5e9ffcc9610ed253f3bf77718b7b893fa1786c12d",
-      "browser_download_url": "https://github.com/SroedingerS/AudiobooksNova-Releases/releases/download/v3.0.3k/AudiobooksNova-3.0.3k.apk"
+      "name": "AudiobooksNova-3.0.3l.apk",
+      "size": 15765878,
+      "digest": "sha256:3bc344a1275c2b7eb72c241b472975fbd9ec4d444e3ad08eeae825160cd74f42",
+      "browser_download_url": "https://github.com/SroedingerS/AudiobooksNova-Releases/releases/download/v3.0.3l/AudiobooksNova-3.0.3l.apk"
     }
   ]
 }
