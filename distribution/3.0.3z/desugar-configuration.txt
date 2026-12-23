@@ -1,0 +1,25 @@
+Java API compatibility runtime for Nova 3.0.3z
+
+Runtime coordinates: com.android.tools:desugar_jdk_libs_nio:2.1.5.
+Build configuration coordinates: com.android.tools:desugar_jdk_libs_configuration_nio:2.1.5.
+These upstream runtime components have not been modified by Nova.
+
+Corresponding upstream source archive:
+desugar_jdk_libs-2.1.5-sources.zip
+https://github.com/google/desugar_jdk_libs/commit/73170c345e6a762fc6a1f0301bb15218850023ef
+Upstream commit description: Prepare for jdk-11 based desugared library version 2.1.5.
+
+The archive preserves upstream source, copyright, licensing notices and build materials.
+It includes the JDK 11 source used by this compatibility library, not Nova application source.
+See its LICENSE and ADDITIONAL_LICENSE_INFO. GPL version 2 with the Classpath Exception
+applies to designated runtime source files; other upstream components keep their stated licenses.
+The Nova application is an independent module and its license is not changed here.
+
+Android Studio/AGP library desugaring compiles and shrinks the runtime for Android:
+https://developer.android.com/studio/write/java8-support
+Use the published runtime version and its NIO configuration with AGP 8.9.2 / JDK 17,
+isCoreLibraryDesugaringEnabled=true, minSdk=23. No Nova source, keys, tokens,
+personal data or signing configuration are included in these materials.
+
+
+
