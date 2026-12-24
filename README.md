@@ -12,7 +12,7 @@
 
 Откройте раздел **Releases** и выберите последний файл `AudiobooksNova-*.apk`. Для обновления поверх установленной Nova цифровая подпись APK должна совпадать.
 
-Актуальная версия: **3.0.4a**. Продолжение после паузы, названия глав и резервное скачивание обновлений. [Описание изменений](RELEASE-3.0.4a.md) · [Скачать APK](https://raw.githubusercontent.com/SroedingerS/AudiobooksNova-Releases/3bab409142d09016f5dce5414618e1db57aa143a/distribution/3.0.4a/AudiobooksNova-3.0.4a.apk).
+Актуальная версия: **3.0.4b**. Запуск скачанных глав во время синхронизации и восстановление чтения Google Диска. [Описание изменений](RELEASE-3.0.4b.md) · [Скачать APK](https://raw.githubusercontent.com/SroedingerS/AudiobooksNova-Releases/f641633873944f8369437a6484f24b9413e9265b/distribution/3.0.4b/AudiobooksNova-3.0.4b.apk).
 
 Минимальная версия: Android 6.0 (API 23). Поддерживаются телефоны, планшеты и Android TV, книжная и альбомная ориентации.
 
