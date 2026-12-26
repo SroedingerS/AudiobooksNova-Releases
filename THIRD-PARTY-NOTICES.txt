@@ -1,4 +1,4 @@
-Third-party notices for Nova 3.0.4b.
+Third-party notices for Nova 3.0.4c.
 
 Optional SMB1 compatibility: eu.agno3.jcifs:jcifs-ng:2.1.9.
 Unmodified upstream library, GNU Lesser General Public License 2.1 or later.
@@ -7,8 +7,8 @@ Individual copyright notices are retained in the complete source archive.
 Source tag jcifs-ng-2.1.9, commit 68a67da2e56ab8238e994ffa0256cbb9c4c19a91:
 https://github.com/AgNO3/jcifs-ng/tree/68a67da2e56ab8238e994ffa0256cbb9c4c19a91
 The complete source, LGPL text and replacement utilities are supplied with this release:
-https://raw.githubusercontent.com/SroedingerS/AudiobooksNova-Releases/7191c6cd5e1d3396f118dc25aab69b2cfe10c8b1/distribution/3.0.4b/jcifs-ng-2.1.9-Nova-3.0.4b-materials.zip
-https://github.com/SroedingerS/AudiobooksNova-Releases/releases/tag/v3.0.4b
+https://raw.githubusercontent.com/SroedingerS/AudiobooksNova-Releases/7191c6cd5e1d3396f118dc25aab69b2cfe10c8b1/distribution/3.0.4c/jcifs-ng-2.1.9-Nova-3.0.4c-materials.zip
+https://github.com/SroedingerS/AudiobooksNova-Releases/releases/tag/v3.0.4c
 Nova permits modification for the customer's own use and reverse engineering
 for debugging such modifications when replacing this library. Rights to the
 library itself are governed by the full LGPL and are not restricted by this notice.
@@ -26,8 +26,8 @@ https://github.com/google/desugar_jdk_libs/commit/73170c345e6a762fc6a1f0301bb152
 The complete corresponding upstream source archive is available at:
 https://codeload.github.com/google/desugar_jdk_libs/zip/73170c345e6a762fc6a1f0301bb15218850023ef
 License and build configuration:
-https://raw.githubusercontent.com/SroedingerS/AudiobooksNova-Releases/7191c6cd5e1d3396f118dc25aab69b2cfe10c8b1/distribution/3.0.4b/LICENSE-desugar-jdk-libs-2.1.5.txt
-https://raw.githubusercontent.com/SroedingerS/AudiobooksNova-Releases/7191c6cd5e1d3396f118dc25aab69b2cfe10c8b1/distribution/3.0.4b/desugar-configuration.txt
+https://raw.githubusercontent.com/SroedingerS/AudiobooksNova-Releases/7191c6cd5e1d3396f118dc25aab69b2cfe10c8b1/distribution/3.0.4c/LICENSE-desugar-jdk-libs-2.1.5.txt
+https://raw.githubusercontent.com/SroedingerS/AudiobooksNova-Releases/7191c6cd5e1d3396f118dc25aab69b2cfe10c8b1/distribution/3.0.4c/desugar-configuration.txt
 Designated library files use GPL version 2 with the Classpath Exception; see the
 upstream LICENSE and ADDITIONAL_LICENSE_INFO for all included components.
 Nova is an independent application module; its license is not changed by this runtime.
