@@ -12,7 +12,7 @@
 
 Откройте раздел **Releases** и выберите последний файл `AudiobooksNova-*.apk`. Для обновления поверх установленной Nova цифровая подпись APK должна совпадать.
 
-Актуальная версия: **3.0.4e**. Пояснение о скачивании Akniga, удобнее открывать описание, доработана синхронизация позиции и озвучка. [Описание изменений](RELEASE-3.0.4e.md) · [Скачать APK](https://raw.githubusercontent.com/SroedingerS/AudiobooksNova-Releases/26cc55dc758ee6a92cb9053944211f251f89683b/distribution/3.0.4e/AudiobooksNova-3.0.4e.apk).
+Актуальная версия: **3.0.4f**. Исправлено получение позиции из облака и возобновление скачанных глав. Добавлен выбор отметки из ссылки YouTube. [Описание изменений](RELEASE-3.0.4f.md) · [Скачать APK](https://raw.githubusercontent.com/SroedingerS/AudiobooksNova-Releases/3d68b0c8fe034399baa1b237a40317175a57dff4/distribution/3.0.4f/AudiobooksNova-3.0.4f.apk).
 
 Минимальная версия: Android 6.0 (API 23). Поддерживаются телефоны, планшеты и Android TV, книжная и альбомная ориентации.
 
